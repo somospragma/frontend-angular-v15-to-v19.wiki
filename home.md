@@ -125,7 +125,7 @@ Para más información, consulta la sección: [Configuración e inicio rápido c
 
 Paso a paso para configurarlo: [Guía de configuración paso a paso](/como-usar-el-arquetipo)
 
-Contenido del arquetipo: [Estructura y distribución del arquetipo](/como-usar-el-arquetipo)
+Contenido del arquetipo: [Estructura y distribución del arquetipo](https://github.com/somospragma/frontend-angular-v15-to-v19/wiki/%F0%9F%93%96-Estructura-y-distribuci%C3%B3n-del-arquetipo)
 
 <br />
 <br />
