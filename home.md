@@ -123,7 +123,7 @@ Trabaja con Angular utilizando Standalone Components. Si deseas usar otra versi�
 
 Para más información, consulta la sección: [Configuración e inicio rápido con el arquetipo](https://github.com/somospragma/frontend-angular-v15-to-v19/wiki/%E2%9C%85-Configuraci%C3%B3n-e-inicio-r%C3%A1pido-con-el-arquetipo)
 
-Paso a paso para configurarlo: [Guía de configuración paso a paso](/como-usar-el-arquetipo)
+Paso a paso para configurarlo: [Guía de configuración paso a paso](https://github.com/somospragma/frontend-angular-v15-to-v19/wiki/%F0%9F%91%9F-Gu%C3%ADa-de-configuraci%C3%B3n-paso-a-paso)
 
 Contenido del arquetipo: [Estructura y distribución del arquetipo](https://github.com/somospragma/frontend-angular-v15-to-v19/wiki/%F0%9F%93%96-Estructura-y-distribuci%C3%B3n-del-arquetipo)
 
