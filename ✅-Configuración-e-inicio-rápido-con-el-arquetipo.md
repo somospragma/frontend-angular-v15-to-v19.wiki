@@ -1,61 +1,63 @@
-<h1 align="center">Arquetipo Angular Pragma</h1>
-<div align="center">
-  <picture >
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/cea4d0f148a7a46b43ab1bf84c7f4e456a166e09/tecnologias/pragma_solido_ok.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/cea4d0f148a7a46b43ab1bf84c7f4e456a166e09/tecnologias/pragma_blanco_ok.png">
-    <img alt="Logo Pragma" src="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/cea4d0f148a7a46b43ab1bf84c7f4e456a166e09/tecnologias/pragma_blanco_ok.png" width="auto" height="50px">
-  </picture>
-</div>
 
-<h2 align="center">Angular | La plataforma moderna para el desarrollo web.</h2>
+# 1. **Como descargar** 
+
+- Puedes descargar el archivo ZIP del arquetipo desde [AQUI](https://github.com/somospragma/frontend-angular-v15-to-v19/archive/refs/heads/main.zip).
+- Si necesitas una versión específica, revisa las etiquetas (tags) en el repositorio y descarga la correspondiente desde [AQUI](https://github.com/somospragma/frontend-angular-v15-to-v19/tags) 
+- Para clonar el repositorio desde una rama específica según la versión requerida, sigue estos pasos:
+
+```bash
+git clone --depth=1 --branch <nombre-rama> <URL_DEL_REPO>
+```
+- Cambia el la url de origen (origin) del repositorio si es necesario o reinicia Git.
+
+Importante: Evita realizar cambios en este repositorio, a menos que sea una contribución.
+
+## Servidor de Desarrollo
+
+Ejecute `ng serve` o `npm run start` para un servidor de desarrollo. Navegue hasta `http://localhost:4200/`. La aplicación se recargará automáticamente si cambia alguno de los archivos fuente. Admite componentes independientes.
+
+```bash 
+ng serve
+``` 
+
+```bash
+npm start
+``` 
 
 
+## Aruitectura de Codigo.
+
+Ejecute `ng generate component component-name --standalone` para generar un nuevo componente. También puede usar `ng generate directive|pipe|service|class|guard|interface|enum|module`. Tenga en cuenta el uso del principio LIFT para Angular, puede ver más información [aquí](https://pragma.workplace.com/work/knowledge/3162767777360606) o use la extensión Angular schematics para Visual Studio Code.
 
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Angular-red?logo=angular" />
-  <img src="https://img.shields.io/badge/Standalone-Components-blue" />
-  <img src="https://img.shields.io/badge/license-MIT-green" />
-</p>
+## Build
 
+Ejecute `npm run build` para construir el proyecto. Los artefactos de compilación se almacenarán en el directorio `dist/`.
 
-<p align="center">
-  <img src="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/56dde5d42a52d5a25e890c03785a28c9047b2263/tecnologias/angular_ok.png" alt="angular-logo" width="auto" height="100px"/>
+## Ejecutando Test Unitarios
 
-  <img src="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/56dde5d42a52d5a25e890c03785a28c9047b2263/tecnologias/eslint_ok.png" alt="eslint-logo" width="auto" height="100px"/>
+Para ejecutar las pruebas unitarias a través de [JEST](https://jestjs.io/docs/getting-startedo). De forma predeterminada, AppComponent evalúa 3 pruebas unitarias. Cada componente debe contener pruebas unitarias y una covertura minima del 70%. 
 
-  <img src="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/56dde5d42a52d5a25e890c03785a28c9047b2263/tecnologias/jest_ok.png" alt="jest-logo" width="auto" height="100px"/>
+Ejeucte los comandos según corresponda:
 
-  <img src="https://github.com/fernando-jaramillo-pragma/fernando-jaramillo-pragma/blob/56dde5d42a52d5a25e890c03785a28c9047b2263/tecnologias/prettier_ok.png" alt="prettier-logo" width="auto" height="100px"/>
-  <br>
+```bash 
+npm run test
+``` 
+```bash 
+npm run test:watch
+``` 
 
-</p>
+```bash 
+npm run test:coverage
+``` 
 
-<p align="center">
-  <i>Angular es una plataforma de desarrollo para crear aplicaciones web móviles y de escritorio <br> utilizando Typescript/JavaScript y otros lenguajes</i>
-  <br>
-  <a href="https://angular.io/docs" target="_blank">
-    <strong>www.angular.io</strong>
-  </a>
-  <br>
-</p>
-
-----
-
-# Angular CLI
-
-Este proyecto ha sido generado con [Angular CLI](https://github.com/angular/angular-cli).
-
-Trabaja con Angular utilizando Standalone Components. Si deseas usar otra versión de Angular, puedes revisar las tags o ramas disponibles en este repositorio.
-
-# **Control del Versiones**
-
+# 2. **Control del Versiones**
 
 <table>
   <thead>
     <tr>
       <th colspan="6" style="background-color: #0574c1; text-align: center">
-        Historial de cambios entre versiones
+        REGISTRO DE CAMBIOS ENTRE VERSIONES
       </th>
     </tr>
     <tr>
@@ -72,13 +74,13 @@ Trabaja con Angular utilizando Standalone Components. Si deseas usar otra versi�
       <td>5.0-alpha</td>
       <td>Angular v19 Alpha</td>
       <td>Arquetipo Standalone</td>
-      <td>N/A</td>
+      <td>n/a</td>
       <td>v19-standalone-alpha</td>
       <td>Marzo - 2025</td>
     </tr>
     <tr>
       <td>5.0</td>
-      <td>Angular v19</td>
+      <td>Angular v19 </td>
       <td>Arquetipo Standalone</td>
       <td>v19-standalone</td>
       <td>v19-standalone</td>
@@ -119,13 +121,53 @@ Trabaja con Angular utilizando Standalone Components. Si deseas usar otra versi�
   </tbody>
 </table>
 
-# 📌 Cómo usar el arquetipo
+# 3. **Arquitectura**
 
-Para más información, consulta la sección: [Configuración e inicio rápido con el arquetipo](/como-usar-el-arquetipo)
+ Tenga en cuenta la arquitectura utilizada en el arquetipo. Para más información, consulte [aquí](https://pragma.workplace.com/work/knowledge/3162767777360606) o utilice la extensión Angular Schematics para Visual Studio Code.
 
-Paso a paso para configurarlo: [Guía de configuración paso a paso](/como-usar-el-arquetipo)
+<table>
+  <thead>
+    <tr>
+     <th colspan="2" style="background-color: #0574c1; text-align: center">
+       ARQUITECTURA PARA ARQUETIPO ANGULAR
+     </th>
+    </tr>
+   </thead>
+  <tbody>
+  <tr>
+    <td>Core</td>
+    <td>Carpeta que contiene gran parte de la lógica de la aplicación.</td>
+  </tr>
+  <tr>
+    <td>Modules</td>
+    <td>Carpeta que contiene Modules módulos lazy loading.</td>
+  </tr>
+  <tr>
+    <td>Shared</td>
+    <td>Contiene componentes, directivas, interfaces o cualquier archivo que sea usado en toda la aplicación.</td>
+  </tr>
+  <tr>
+    <td>Configs</td>
+    <td>Carpeta que contiene archivos de configuración de la aplicación.</td>
+  </tr>
+  <tr>
+    <td>Assets</td>
+    <td>Carpeta que contiene SCSS, imágenes, iconos, fuentes, etc.</td>
+  </tr>
+ </tbody>
+</table>
 
-Contenido del arquetipo: [Estructura y distribución del arquetipo](/como-usar-el-arquetipo)
+# 4. **Caso de uso**
+
+Puede explorar un [SHOWCASE](https://github.com/somospragma/frontend-angular-v15-to-v19) desde la rama **_`showcase`_**, Este caso de uso simula un CRUD de personas y aplica la arquitectura recomendada junto con Atomic Design.
+
+# 5. **Talent Pool** 🎁
+
+"El talento no solo hay que encontrarlo, hay que guiarlo en la dirección correcta." Talent Pool
+
+## Autor 🤖
+
+PRAGMA 💜
 
 <br />
 <br />
