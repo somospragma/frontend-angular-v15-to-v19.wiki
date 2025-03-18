@@ -88,4 +88,4 @@ const routes: Routes = [
 
 # 📌 Diagrama de arquitectura para visualizar la estructura del arquetipo
 
-![image](uploads/ed9ae3d359a15c220e7be65e651a27c7/image.png){width=214 height=562}
+![image](https://github.com/user-attachments/assets/ad1e7ea4-a814-4892-8940-cf7c1cf29a03)
